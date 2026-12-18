@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "version": 33,
-  "versionId": "f27dccfd-de6d-4de6-835a-c3ad67a87ed5",
-  "rulesSha256": "c215ed2a3b9727567900e6636d91969473db25446ce282bfdee5d56178d10f64",
-  "sourceSha256": "a31c0c05d18024a7733285b291acbd78e4214c3ae40a2e2c88ae9f6ad589db95",
-  "firstObservedAt": "2026-12-16T17:45:31.734Z",
-  "publicationPreparedAt": "2026-12-16T17:45:33.166Z",
+  "version": 34,
+  "versionId": "64f35f2b-ffbd-48d2-b915-0460231b3ad1",
+  "rulesSha256": "fb8f577e56103eb208c83c101e0b9f25dcebd3bf4e49bbd3c8d65fe60bc08eb6",
+  "sourceSha256": "60c052fa391c7d55d57acfdf4818d390e1c1c7cf82435589e9be6852310bab24",
+  "firstObservedAt": "2026-12-18T12:30:31.174Z",
+  "publicationPreparedAt": "2026-12-18T12:30:32.869Z",
   "checkAtPublication": {
-    "completedAt": "2026-12-16T17:45:31.734Z",
+    "completedAt": "2026-12-18T12:30:31.174Z",
     "liveServiceValidated": true,
-    "liveCheckedAt": "2026-12-16T17:45:31.309Z",
+    "liveCheckedAt": "2026-12-18T12:30:30.806Z",
     "endpoint": "/api2/v2/init"
   },
   "website": "https://www.dynamicrule.com"
